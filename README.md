@@ -1,4 +1,4 @@
-# BIRTHDAY GIFT PROCUREMENT – ASSIGNMENT 001 (BG-001)
+# BOYFRIEND AESTHETIC UPGRADE – ASSIGNMENT 0608 (BG-0608)
 
 A lightweight, static, responsive academic-style assignment portal issued by **The Birthday Department**.
 
@@ -25,11 +25,11 @@ Open `js/catalogue.js` and edit `window.ASSIGNMENT_DATA.meta`:
 
 ```js
 meta: {
-  assignmentTitle: "Birthday Gift Procurement",
-  assignmentNumber: "BG-001",
-  issuedBy: "The Birthday Department",
-  assignedTo: "The Concerned Individual",
-  submissionDeadline: "My Birthday", // Change to your exact date
+  assignmentTitle: "Boyfriend Aesthetic Upgrade",
+  assignmentNumber: "BG-0608",
+  issuedBy: "Yash Shah",
+  assignedTo: "Yash Shah's  Jaivi Shah also refered as 'Jayu','Gotu','Babu' and much more",
+  submissionDeadline: "29 Dec", // Change to your exact date
   assignmentStatus: "Pending Submission"
 }
 ```

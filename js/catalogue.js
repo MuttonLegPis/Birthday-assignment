@@ -1,5 +1,5 @@
 /**
- * BIRTHDAY GIFT PROCUREMENT — ASSIGNMENT 001 (BG-001)
+ * BOYFRIEND AESTHETIC UPGRADE — ASSIGNMENT 0608 (BG-0608)
  * ============================================================================
  * EDITABLE CONFIGURATION & REFERENCE CATALOGUE
  *
@@ -19,11 +19,11 @@
 
 window.ASSIGNMENT_DATA = {
   meta: {
-    assignmentTitle: "Birthday Gift Procurement",
-    assignmentNumber: "BG-001",
-    issuedBy: "The Birthday Department",
-    assignedTo: "The Concerned Individual",
-    submissionDeadline: "My Birthday", // <-- Edit this date anytime (e.g., "October 14, 2026")
+    assignmentTitle: "Boyfriend Aesthetic Upgrade",
+    assignmentNumber: "BG-0608",
+    issuedBy: "Yash Shah",
+    assignedTo: "Jaivi Parikh (Later refered as Jaivi Shah)",
+    submissionDeadline: "29 Dec 2026", // <-- Edit this date anytime (e.g., "October 14, 2026")
     assignmentStatus: "Pending Submission"
   },
 

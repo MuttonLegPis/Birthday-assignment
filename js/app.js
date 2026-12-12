@@ -1,5 +1,5 @@
 /**
- * BIRTHDAY GIFT PROCUREMENT — ASSIGNMENT 001 (BG-001)
+ * BOYFRIEND AESTHETIC UPGRADE — ASSIGNMENT 0608 (BG-0608)
  * Reusable product card renderer, metadata hydration, and stepped section navigation.
  */
 
@@ -405,11 +405,6 @@
     });
 
     initStepNavigation();
-
-    const printBtn = document.getElementById("print-brief-btn");
-    if (printBtn) {
-      printBtn.addEventListener("click", () => window.print());
-    }
   }
 
   document.addEventListener("DOMContentLoaded", init);

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BIRTHDAY GIFT PROCUREMENT — ASSIGNMENT 001 (BG-001)
+   BOYFRIEND AESTHETIC UPGRADE — ASSIGNMENT 0608 (BG-0608)
    Minimalist Editorial / Academic Brief Stylesheet
    ========================================================================== */
 
@@ -154,29 +154,6 @@ a {
 
 .portal-nav a.is-active::after {
   transform: scaleX(1);
-}
-
-.print-btn {
-  appearance: none;
-  background: transparent;
-  border: 1px solid var(--border-medium);
-  border-radius: var(--radius-sm);
-  padding: 0.32rem 0.72rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--text-secondary);
-  cursor: pointer;
-  transition: border-color var(--transition-fast), background-color var(--transition-fast),
-    color var(--transition-fast);
-}
-
-.print-btn:hover,
-.print-btn:focus-visible {
-  border-color: var(--border-strong);
-  background-color: var(--bg-ink);
-  color: var(--bg-surface);
 }
 
 /* ==========================================================================
@@ -396,13 +373,16 @@ a {
 .step-panel.is-active .overview-item:nth-child(4),
 .step-panel.is-active .product-card:nth-child(4),
 .step-panel.is-active .criteria-item:nth-child(4),
-.step-panel.is-active .checklist-items li:nth-child(4) {
+.step-panel.is-active .checklist-items li:nth-child(4),
+.step-panel.is-active .editorial-prose p:nth-child(4) {
   animation-delay: 215ms;
 }
 
 .step-panel.is-active .overview-item:nth-child(5),
 .step-panel.is-active .product-card:nth-child(5),
-.step-panel.is-active .criteria-item:nth-child(5) {
+.step-panel.is-active .criteria-item:nth-child(5),
+.step-panel.is-active .checklist-items li:nth-child(5),
+.step-panel.is-active .editorial-prose p:nth-child(5) {
   animation-delay: 270ms;
 }
 
@@ -411,9 +391,12 @@ a {
   animation-delay: 325ms;
 }
 
-.step-panel.is-active .disclaimer-box,
-.step-panel.is-active .final-statement {
+.step-panel.is-active .disclaimer-box {
   animation-delay: 220ms;
+}
+
+.step-panel.is-active .final-statement {
+  animation-delay: 310ms;
 }
 
 .section-header {
@@ -497,6 +480,7 @@ a {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  overflow-wrap: break-word;
 }
 
 .mono-value {
@@ -546,7 +530,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 03: Mandatory Deliverables
+   Section 03: Eligible Deliverables
    ========================================================================== */
 
 .compulsory-badge {
@@ -622,12 +606,14 @@ a {
 .deliverable-list {
   margin: 0 0 1.75rem;
   padding-left: 1.15rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
   color: var(--text-secondary);
   flex: 1;
 }
 
 .deliverable-list li {
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.7rem;
 }
 
 .deliverable-list li:last-child {
@@ -924,11 +910,17 @@ a {
 .checklist-items {
   margin: 0;
   padding-left: 1.25rem;
+  line-height: 1.6;
   color: var(--text-secondary);
 }
 
 .checklist-items li {
-  margin-bottom: 0.45rem;
+  margin-bottom: 0.65rem;
+}
+
+.checklist-items strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 .checklist-items li:last-child {
