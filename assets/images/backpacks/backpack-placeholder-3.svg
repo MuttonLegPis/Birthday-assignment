@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Backpack Reference Placeholder 03">
+  <rect width="800" height="600" fill="#EFECE6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <g stroke="#2C2B29" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Rolltop / flap pack silhouette -->
+    <path d="M366 132 C366 112, 434 112, 434 132"/>
+    <path d="M294 174 L314 132 L486 132 L506 174 L512 442 C512 456, 500 466, 486 466 L314 466 C300 466, 288 456, 288 442 Z" fill="#FAF8F4"/>
+    <!-- Top flap fold -->
+    <path d="M294 174 L506 174" stroke="#2C2B29" stroke-width="1.6"/>
+    <path d="M291 232 Q400 248 509 232" stroke="#8E897F" stroke-width="1.2"/>
+    <!-- Dual vertical straps / buckles -->
+    <line x1="348" y1="174" x2="348" y2="338" stroke="#2C2B29" stroke-width="1.4"/>
+    <line x1="452" y1="174" x2="452" y2="338" stroke="#2C2B29" stroke-width="1.4"/>
+    <rect x="339" y="286" width="18" height="22" rx="2" fill="#EFECE6"/>
+    <rect x="443" y="286" width="18" height="22" rx="2" fill="#EFECE6"/>
+  </g>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#706C64">FIG. B-03 — PLACEHOLDER IMAGE</text>
+</svg>

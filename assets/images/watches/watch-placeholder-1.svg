@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Watch Reference Placeholder 01">
+  <rect width="800" height="600" fill="#EFECE6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <!-- Minimalist timepiece line illustration -->
+  <g stroke="#2C2B29" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top & bottom strap -->
+    <path d="M352 130 L360 205 M448 130 L440 205"/>
+    <path d="M360 395 L352 470 M440 395 L448 470"/>
+    <line x1="352" y1="130" x2="448" y2="130"/>
+    <line x1="352" y1="470" x2="448" y2="470"/>
+    <!-- Case -->
+    <circle cx="400" cy="300" r="98" fill="#FAF8F4"/>
+    <circle cx="400" cy="300" r="84" stroke="#8E897F" stroke-width="1"/>
+    <!-- Crown -->
+    <rect x="498" y="289" width="12" height="22" rx="2" fill="#EFECE6"/>
+    <!-- Hour markers -->
+    <line x1="400" y1="226" x2="400" y2="238"/>
+    <line x1="400" y1="362" x2="400" y2="374"/>
+    <line x1="326" y1="300" x2="338" y2="300"/>
+    <line x1="462" y1="300" x2="474" y2="300"/>
+    <!-- Hands -->
+    <line x1="400" y1="300" x2="400" y2="248" stroke-width="2.2"/>
+    <line x1="400" y1="300" x2="440" y2="322" stroke-width="1.8"/>
+    <circle cx="400" cy="300" r="4" fill="#2C2B29"/>
+  </g>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#706C64">FIG. W-01 — PLACEHOLDER IMAGE</text>
+</svg>

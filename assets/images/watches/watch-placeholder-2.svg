@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Watch Reference Placeholder 02">
+  <rect width="800" height="600" fill="#EFECE6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <g stroke="#2C2B29" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Integrated bracelet links -->
+    <rect x="358" y="130" width="84" height="72" rx="2"/>
+    <line x1="358" y1="154" x2="442" y2="154" stroke="#8E897F" stroke-width="1"/>
+    <line x1="358" y1="178" x2="442" y2="178" stroke="#8E897F" stroke-width="1"/>
+    <rect x="358" y="398" width="84" height="72" rx="2"/>
+    <line x1="358" y1="422" x2="442" y2="422" stroke="#8E897F" stroke-width="1"/>
+    <line x1="358" y1="446" x2="442" y2="446" stroke="#8E897F" stroke-width="1"/>
+    <!-- Cushion / octagonal-inspired case -->
+    <rect x="308" y="202" width="184" height="196" rx="34" fill="#FAF8F4"/>
+    <circle cx="400" cy="300" r="76" stroke="#8E897F" stroke-width="1"/>
+    <rect x="492" y="289" width="11" height="22" rx="2" fill="#EFECE6"/>
+    <!-- Sub-dial & hands -->
+    <circle cx="400" cy="332" r="18" stroke="#8E897F" stroke-width="1"/>
+    <line x1="400" y1="300" x2="365" y2="262" stroke-width="2.2"/>
+    <line x1="400" y1="300" x2="445" y2="275" stroke-width="1.8"/>
+    <circle cx="400" cy="300" r="4" fill="#2C2B29"/>
+  </g>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#706C64">FIG. W-02 — PLACEHOLDER IMAGE</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Backpack Reference Placeholder 01">
+  <rect width="800" height="600" fill="#EFECE6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <g stroke="#2C2B29" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top grab handle -->
+    <path d="M366 144 C366 116, 434 116, 434 144"/>
+    <!-- Main body -->
+    <path d="M300 205 C300 156, 336 144, 400 144 C464 144, 500 156, 500 205 L510 434 C510 452, 496 466, 478 466 L322 466 C304 466, 290 452, 290 434 Z" fill="#FAF8F4"/>
+    <!-- Upper zip seam -->
+    <path d="M304 242 Q400 226 496 242" stroke="#8E897F" stroke-width="1.2"/>
+    <!-- Front minimalist pocket -->
+    <rect x="324" y="302" width="152" height="122" rx="10" stroke="#2C2B29" stroke-width="1.4"/>
+    <line x1="336" y1="330" x2="464" y2="330" stroke="#8E897F" stroke-width="1"/>
+    <!-- Side strap hints -->
+    <path d="M294 352 L278 358 L278 418 L291 422" stroke="#8E897F" stroke-width="1.2"/>
+    <path d="M506 352 L522 358 L522 418 L509 422" stroke="#8E897F" stroke-width="1.2"/>
+  </g>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#706C64">FIG. B-01 — PLACEHOLDER IMAGE</text>
+</svg>

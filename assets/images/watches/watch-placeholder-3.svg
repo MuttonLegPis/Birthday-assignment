@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Watch Reference Placeholder 03">
+  <rect width="800" height="600" fill="#EFECE6"/>
+  <rect x="28" y="28" width="744" height="544" fill="none" stroke="#D5D0C5" stroke-width="1"/>
+  <g stroke="#2C2B29" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 128 L360 202 M440 128 L440 202"/>
+    <path d="M360 398 L360 472 M440 398 L440 472"/>
+    <line x1="360" y1="128" x2="440" y2="128"/>
+    <line x1="360" y1="472" x2="440" y2="472"/>
+    <!-- Field / technical watch silhouette -->
+    <circle cx="400" cy="300" r="96" fill="#FAF8F4"/>
+    <circle cx="400" cy="300" r="88" stroke="#2C2B29" stroke-width="1"/>
+    <circle cx="400" cy="300" r="64" stroke="#B5B0A6" stroke-width="1" stroke-dasharray="3 4"/>
+    <rect x="496" y="288" width="12" height="24" rx="2" fill="#EFECE6"/>
+    <!-- Date window -->
+    <rect x="438" y="292" width="20" height="16" stroke="#8E897F" stroke-width="1"/>
+    <line x1="400" y1="300" x2="432" y2="255" stroke-width="2.2"/>
+    <line x1="400" y1="300" x2="348" y2="318" stroke-width="1.8"/>
+    <circle cx="400" cy="300" r="4" fill="#2C2B29"/>
+  </g>
+  <text x="400" y="528" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="2" fill="#706C64">FIG. W-03 — PLACEHOLDER IMAGE</text>
+</svg>

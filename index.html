@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIRTHDAY GIFT PROCUREMENT – ASSIGNMENT 001</title>
+  <meta
+    name="description"
+    content="An official assignment issued by the Birthday Department. Document BG-001."
+  />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Top Institution / Portal Utility Strip -->
+  <header class="portal-bar" aria-label="Document Portal Navigation">
+    <div class="container portal-bar__inner">
+      <div class="portal-bar__brand">
+        <span class="mono-tag">DEPT. OF BIRTHDAYS</span>
+        <span class="portal-bar__divider" aria-hidden="true">/</span>
+        <span class="mono-tag mono-tag--muted">DOC REF: BG-001</span>
+      </div>
+      <nav class="portal-nav" aria-label="Section index">
+        <a href="#overview" data-step-index="0" class="is-active">Overview</a>
+        <a href="#problem-statement" data-step-index="1">Problem</a>
+        <a href="#deliverables" data-step-index="2">Deliverables</a>
+        <a href="#reference-materials" data-step-index="3">References</a>
+        <a href="#evaluation" data-step-index="4">Criteria</a>
+        <a href="#submission" data-step-index="5">Submission</a>
+      </nav>
+      <button type="button" class="print-btn" id="print-brief-btn" title="Print official brief">
+        Print Brief
+      </button>
+    </div>
+  </header>
+
+  <main class="document-shell">
+    <div class="container">
+      <!-- Document Masthead -->
+      <section class="masthead" aria-labelledby="doc-title">
+        <div class="masthead__meta-row">
+          <span class="eyebrow">OFFICIAL ACADEMIC BRIEF</span>
+          <span class="status-pill" id="header-status-pill">Pending Submission</span>
+        </div>
+        <h1 id="doc-title" class="masthead__title">
+          BIRTHDAY GIFT PROCUREMENT – ASSIGNMENT 001
+        </h1>
+        <p class="masthead__subtitle">
+          An official assignment issued by the Birthday Department.
+        </p>
+      </section>
+
+      <!-- Step Progress Bar -->
+      <div class="step-progress" aria-label="Assignment progress">
+        <div class="step-progress__meta">
+          <span class="step-progress__label" id="step-progress-label">SECTION 01 OF 06 — ASSIGNMENT OVERVIEW</span>
+          <div class="step-dots" id="step-dots" role="tablist" aria-label="Jump to section">
+            <button type="button" class="step-dot is-active" data-step-index="0" aria-label="Section 1: Assignment Overview" title="Assignment Overview"></button>
+            <button type="button" class="step-dot" data-step-index="1" aria-label="Section 2: Problem Statement" title="Problem Statement"></button>
+            <button type="button" class="step-dot" data-step-index="2" aria-label="Section 3: Mandatory Deliverables" title="Mandatory Deliverables"></button>
+            <button type="button" class="step-dot" data-step-index="3" aria-label="Section 4: Reference Materials" title="Reference Materials"></button>
+            <button type="button" class="step-dot" data-step-index="4" aria-label="Section 5: Evaluation Criteria" title="Evaluation Criteria"></button>
+            <button type="button" class="step-dot" data-step-index="5" aria-label="Section 6: Assignment Submission" title="Assignment Submission"></button>
+          </div>
+        </div>
+        <div class="step-progress__track" aria-hidden="true">
+          <div class="step-progress__fill" id="step-progress-fill" style="width: 16.6667%"></div>
+        </div>
+      </div>
+
+      <!-- Stepped Section Stage -->
+      <div class="section-stage" id="section-stage">
+      <!-- Section 1: Assignment Overview -->
+      <section id="overview" class="section step-panel is-active" data-step-index="0" data-step-title="Assignment Overview" aria-labelledby="heading-overview">
+        <div class="section-header">
+          <span class="section-number">SECTION 01</span>
+          <h2 id="heading-overview" class="section-title">Assignment Overview</h2>
+        </div>
+
+        <dl class="overview-grid" aria-label="Assignment metadata">
+          <div class="overview-item">
+            <dt>Assignment Title</dt>
+            <dd id="meta-title">Birthday Gift Procurement</dd>
+          </div>
+          <div class="overview-item">
+            <dt>Assignment Number</dt>
+            <dd class="mono-value" id="meta-number">BG-001</dd>
+          </div>
+          <div class="overview-item">
+            <dt>Issued By</dt>
+            <dd id="meta-issued-by">The Birthday Department</dd>
+          </div>
+          <div class="overview-item">
+            <dt>Assigned To</dt>
+            <dd id="meta-assigned-to">The Concerned Individual</dd>
+          </div>
+          <div class="overview-item">
+            <dt>Submission Deadline</dt>
+            <dd id="meta-deadline">My Birthday</dd>
+          </div>
+          <div class="overview-item">
+            <dt>Assignment Status</dt>
+            <dd id="meta-status">
+              <span class="status-indicator" aria-hidden="true"></span>
+              <span id="meta-status-text">Pending Submission</span>
+            </dd>
+          </div>
+        </dl>
+      </section>
+
+      <!-- Section 2: Problem Statement -->
+      <section id="problem-statement" class="section step-panel" data-step-index="1" data-step-title="Problem Statement" aria-labelledby="heading-problem" hidden>
+        <div class="section-header">
+          <span class="section-number">SECTION 02</span>
+          <h2 id="heading-problem" class="section-title">Problem Statement</h2>
+        </div>
+
+        <div class="editorial-prose">
+          <p>
+            You have repeatedly requested suggestions regarding what you should gift me for my
+            birthday. Instead of continuing this unnecessary discussion, you have officially been
+            assigned the responsibility of selecting appropriate gifts.
+          </p>
+          <p>
+            Your task is simple. You are required to procure <strong>TWO</strong> items that meet
+            the requirements mentioned below.
+          </p>
+          <p class="warning-note">
+            Failure to follow the assignment guidelines may result in academic disappointment and
+            permanent damage to your gift-selection reputation.
+          </p>
+        </div>
+      </section>
+
+      <!-- Section 3: Mandatory Deliverables -->
+      <section id="deliverables" class="section step-panel" data-step-index="2" data-step-title="Mandatory Deliverables" aria-labelledby="heading-deliverables" hidden>
+        <div class="section-header">
+          <span class="section-number">SECTION 03</span>
+          <div class="section-header__row">
+            <h2 id="heading-deliverables" class="section-title">Mandatory Deliverables</h2>
+            <span class="compulsory-badge">BOTH DELIVERABLES COMPULSORY</span>
+          </div>
+        </div>
+
+        <p class="section-lead">
+          Submission of a single item will be graded as incomplete. Both deliverables listed below
+          are strictly compulsory and must be fulfilled simultaneously.
+        </p>
+
+        <div class="deliverables-grid">
+          <article class="deliverable-card">
+            <div class="deliverable-card__top">
+              <span class="deliverable-code">DELIVERABLE 01</span>
+              <span class="deliverable-tag">COMPULSORY</span>
+            </div>
+            <h3 class="deliverable-card__title">Deliverable 01 – A Wristwatch</h3>
+            <ul class="deliverable-list">
+              <li>One watch is mandatory.</li>
+              <li>It should be suitable for everyday use.</li>
+              <li>Prioritise aesthetics, quality, versatility and durability.</li>
+              <li>Refer to the reference products provided below for inspiration.</li>
+            </ul>
+            <div class="deliverable-card__footer">
+              <a href="#reference-materials" class="inline-anchor" data-jump-step="3" data-jump-anchor="watch-catalogue">
+                Inspect Watch Reference Catalogue &rarr;
+              </a>
+            </div>
+          </article>
+
+          <article class="deliverable-card">
+            <div class="deliverable-card__top">
+              <span class="deliverable-code">DELIVERABLE 02</span>
+              <span class="deliverable-tag">COMPULSORY</span>
+            </div>
+            <h3 class="deliverable-card__title">Deliverable 02 – An Everyday Backpack</h3>
+            <ul class="deliverable-list">
+              <li>One everyday backpack is mandatory.</li>
+              <li>It should be suitable for daily use, college, work and general travel.</li>
+              <li>Prioritise functionality, aesthetics, build quality and comfort.</li>
+              <li>Refer to the reference products provided below for inspiration.</li>
+            </ul>
+            <div class="deliverable-card__footer">
+              <a href="#reference-materials" class="inline-anchor" data-jump-step="3" data-jump-anchor="backpack-catalogue">
+                Inspect Backpack Reference Catalogue &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Reference Materials -->
+      <section id="reference-materials" class="section step-panel" data-step-index="3" data-step-title="Reference Materials" aria-labelledby="heading-reference" hidden>
+        <div class="section-header">
+          <span class="section-number">SECTION 04</span>
+          <h2 id="heading-reference" class="section-title">Reference Materials</h2>
+        </div>
+
+        <div class="reference-notice">
+          <span class="reference-notice__label">ADVISORY NOTE</span>
+          <p>
+            The items catalogued below serve strictly as stylistic and functional inspiration. They
+            are suggestions to calibrate your judgement—<strong>not</strong> a mandatory exact
+            shopping list.
+          </p>
+        </div>
+
+        <!-- Watch Reference Catalogue -->
+        <div id="watch-catalogue" class="catalogue-block" aria-labelledby="heading-watch-catalogue">
+          <div class="catalogue-block__header">
+            <div>
+              <span class="catalogue-code">APPENDIX A</span>
+              <h3 id="heading-watch-catalogue" class="catalogue-title">
+                Watch Reference Catalogue
+              </h3>
+            </div>
+            <span class="catalogue-count" id="watch-count">0 Items</span>
+          </div>
+
+          <div class="catalogue-grid" id="watch-grid">
+            <!-- Reusable product cards injected by js/app.js -->
+          </div>
+        </div>
+
+        <!-- Backpack Reference Catalogue -->
+        <div
+          id="backpack-catalogue"
+          class="catalogue-block"
+          aria-labelledby="heading-backpack-catalogue"
+        >
+          <div class="catalogue-block__header">
+            <div>
+              <span class="catalogue-code">APPENDIX B</span>
+              <h3 id="heading-backpack-catalogue" class="catalogue-title">
+                Backpack Reference Catalogue
+              </h3>
+            </div>
+            <span class="catalogue-count" id="backpack-count">0 Items</span>
+          </div>
+
+          <div class="catalogue-grid" id="backpack-grid">
+            <!-- Reusable product cards injected by js/app.js -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Selection Guidelines (Evaluation Criteria) -->
+      <section id="evaluation" class="section step-panel" data-step-index="4" data-step-title="Evaluation Criteria" aria-labelledby="heading-evaluation" hidden>
+        <div class="section-header">
+          <span class="section-number">SECTION 05</span>
+          <h2 id="heading-evaluation" class="section-title">Evaluation Criteria</h2>
+        </div>
+
+        <ol class="criteria-list">
+          <li class="criteria-item">
+            <span class="criteria-num">01</span>
+            <div class="criteria-body">
+              <h3>Aesthetics</h3>
+              <p>The gift should look good.</p>
+            </div>
+          </li>
+          <li class="criteria-item">
+            <span class="criteria-num">02</span>
+            <div class="criteria-body">
+              <h3>Quality</h3>
+              <p>Avoid cheap, poorly constructed products.</p>
+            </div>
+          </li>
+          <li class="criteria-item">
+            <span class="criteria-num">03</span>
+            <div class="criteria-body">
+              <h3>Practicality</h3>
+              <p>Both items should actually be useful.</p>
+            </div>
+          </li>
+          <li class="criteria-item">
+            <span class="criteria-num">04</span>
+            <div class="criteria-body">
+              <h3>Thoughtfulness</h3>
+              <p>Put some effort into the selection.</p>
+            </div>
+          </li>
+          <li class="criteria-item">
+            <span class="criteria-num">05</span>
+            <div class="criteria-body">
+              <h3>Budget</h3>
+              <p>Use the reference prices as a general indication, not a strict limit.</p>
+            </div>
+          </li>
+        </ol>
+
+        <blockquote class="disclaimer-box">
+          <span class="disclaimer-box__label">DISCLAIMER</span>
+          <p>
+            The reference catalogue is intended to provide guidance regarding my preferences. You are
+            not restricted to selecting the exact products displayed.
+          </p>
+        </blockquote>
+      </section>
+
+      <!-- Section 6: Submission Requirements (Assignment Submission) -->
+      <section id="submission" class="section section--final step-panel" data-step-index="5" data-step-title="Assignment Submission" aria-labelledby="heading-submission" hidden>
+        <div class="section-header">
+          <span class="section-number">SECTION 06</span>
+          <h2 id="heading-submission" class="section-title">Assignment Submission</h2>
+        </div>
+
+        <div class="submission-checklist">
+          <p class="submission-checklist__intro">
+            A valid submission must satisfy all four conditions listed below:
+          </p>
+          <ul class="checklist-items">
+            <li>One wristwatch.</li>
+            <li>One everyday backpack.</li>
+            <li>Both items must be presented as birthday gifts.</li>
+            <li>The recipient must approve the final selection.</li>
+          </ul>
+        </div>
+
+        <div class="final-statement">
+          <p class="final-statement__quote">
+            Remember: You are not being asked what to buy. You are being given an opportunity to
+            demonstrate your gift-selection abilities.
+          </p>
+          <p class="final-statement__closing">
+            GOOD LUCK. YOUR PERFORMANCE WILL BE EVALUATED.
+          </p>
+        </div>
+      </section>
+      </div>
+
+      <!-- Next / Back Section Navigation -->
+      <nav class="step-controls" aria-label="Section navigation controls">
+        <button type="button" class="step-btn step-btn--back" id="prev-step-btn" disabled>
+          <span class="step-btn__arrow" aria-hidden="true">&larr;</span>
+          <span class="step-btn__content">
+            <span class="step-btn__kicker">Previous Section</span>
+            <span class="step-btn__label" id="prev-step-label">Start of Brief</span>
+          </span>
+        </button>
+
+        <div class="step-controls__counter" aria-live="polite">
+          <span id="step-counter-current">01</span>
+          <span class="step-controls__sep">/</span>
+          <span id="step-counter-total">06</span>
+        </div>
+
+        <button type="button" class="step-btn step-btn--next" id="next-step-btn">
+          <span class="step-btn__content">
+            <span class="step-btn__kicker">Next Section</span>
+            <span class="step-btn__label" id="next-step-label">Problem Statement</span>
+          </span>
+          <span class="step-btn__arrow" aria-hidden="true">&rarr;</span>
+        </button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="doc-footer">
+    <div class="container doc-footer__inner">
+      <span>THE BIRTHDAY DEPARTMENT &mdash; DOCUMENT BG-001</span>
+      <span>ISSUED FOR MANDATORY COMPLIANCE</span>
+    </div>
+  </footer>
+
+  <script src="js/catalogue.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
