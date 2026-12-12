@@ -727,8 +727,8 @@ a {
 
 .catalogue-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.35rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.25rem;
 }
 
 /* Reusable Product Card */
@@ -750,8 +750,8 @@ a {
 
 .product-card__media {
   position: relative;
-  aspect-ratio: 4 / 3;
-  background-color: var(--bg-subtle);
+  aspect-ratio: 1 / 1;
+  background-color: #ffffff;
   border-bottom: 1px solid var(--border-light);
   overflow: hidden;
 }
@@ -759,7 +759,7 @@ a {
 .product-card__img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 460ms var(--ease-editorial);
 }
 
